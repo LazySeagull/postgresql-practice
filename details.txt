@@ -1,0 +1,4 @@
+host=localhost
+username=postgres
+pass= Atee05ispro
+port=5432
